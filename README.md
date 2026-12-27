@@ -1,59 +1,75 @@
-# 안녕하세요, 김태연입니다
+<div align="center">
 
-### AI Engineer | VLM · AI 에이전트 · 객체 탐지
+![Profile Views](https://komarev.com/ghpvc/?username=black940514&color=4C8EDA&style=flat-square&label=Views)
 
-도로 CCTV의 돌발상황을 판정하는 VLM과 객체 탐지 모델을 학습하고 평가해 현장 운영에 올렸습니다. 개인 프로젝트로는 의료 AI 에이전트를 만들고, 잘못된 처방을 막는지 직접 평가했습니다.
+# kimtaeyoun
 
-**[포트폴리오 보기](https://black940514.github.io/portfolio/)**
+**AI Engineer** · Computer Vision · ITS
 
----
-
-### 기술
-
-![Python](badges/python.svg)
-![PyTorch](badges/pytorch.svg)
-![Qwen3-VL](badges/qwen3-vl.svg)
-![LoRA](badges/lora.svg)
-![vLLM](badges/vllm.svg)
-![AI Agent](badges/ai-agent.svg)
-![RT-DETRv2](badges/rt-detrv2.svg)
-![TensorRT](badges/tensorrt.svg)
-![FastAPI](badges/fastapi.svg)
-![Docker](badges/docker.svg)
+</div>
 
 ---
 
-### 대표 프로젝트
+## About
 
-#### 1. VLM 돌발상황 판정
-객체 탐지가 올린 CCTV 이벤트를 VLM이 다시 보고 유형을 판정합니다.
-* **결과:** 정확도 39.7% → **92.6%** (평가영상 272건, 1회 추론)
-* **방법:** Qwen3-VL-8B QLoRA 파인튜닝, 판정 대상을 빨간 박스와 확대 화면으로 지정
-* **운영:** 4-bit 양자화로 추론 VRAM 58% 감소
+ITS(지능형교통시스템) 분야에서 영상 분석 업무를 하고 있습니다.
 
-#### 2. 잘못된 처방을 막는 의료 AI 에이전트 (개인 프로젝트)
-환자 기록을 조회하고 처방하는 에이전트입니다. 합성 환자 데이터로 평가했습니다.
-* **결과:** 잘못된 요청을 처방한 횟수 22 → **1회** (180회 중, 가드레일 끔 → 켬)
-* **방법:** agent 루프, 업무별 도구 9개, 처방 직전 가드레일
-* **복구:** 저장 응답이 끊긴 시험 180회 모두 등록 완료
+회사에서는 차량 Re-ID, 영상 보정, 도로 Segmentation 분석 등을 담당하고 있고, 개인적으로는 다양한 논문 읽는 걸 좋아합니다.
 
-#### 3. 도로 CCTV 객체 탐지와 학습 파이프라인
-* **결과:** 72시간 국가 공인평가 정탐지율 **100%**, 오탐지 **0건** (R50), 운영 모델(R34)은 현장 671대에서 사용
-* **방법:** 자동 라벨링, 사람 검수, 재학습, 비교 평가를 잇는 파이프라인
+**ITS World Congress 2026**에 차량 재식별 시스템 관련 논문을 제출했습니다.
 
-#### 4. 번호판 인식 실패 복구 (차량 Re-ID)
-* **결과:** 실패 53,338건 중 **71.7%** 자동 복구, 층화 표본 1,000건 검수 정확도 97.3% (시범 운영 10일)
-* **논문:** ITS World Congress 2026 Technical Paper, 제1저자 발표
+올해 대학원에 입학했습니다. 회사 다니면서 공부하는 게 쉽진 않지만, 하고 싶은 연구(이미지, 영상처리 + 최근에는 3d gen)를 제대로 해보고 싶어서요.
 
 ---
 
-### 공개 코드와 영상
+## Tech
 
-* [컴퓨터비전 데모 영상](https://black940514.github.io/cv-portfolio-demos/)
-* [수술 영상으로 혈관 지도 만들기](https://github.com/black940514/fetoscopy-vessel-map)
-* [다중 객체 추적 알고리즘 비교](https://github.com/black940514/MOT-Algorithm-Study)
+**Vision**: PyTorch, OpenCV, YOLO, TransReID, SAM, FAISS
 
-### 연락처
+**ML**: LightGBM, XGBoost, CatBoost, SHAP, WTTE-RNN
 
-* **Email:** xodus4352@naver.com
-* **Blog:** [ty-analyst.tistory.com](https://ty-analyst.tistory.com)
+**LLM**: LangChain, RAG
+
+**Infra**: Docker, MLFlow, FastAPI, uv
+
+---
+
+## Projects
+
+### 업무 관련
+
+| Project | Description | Highlight |
+|---------|-------------|-----------|
+| [ai-vehicle-reid](https://github.com/black940514/ai-vehicle-reid) | ITS 차량 재식별 시스템 (TransReID, FAISS) | **73.62% 복구율**, ITS World Congress 논문 |
+| [its-maintenance](https://github.com/black940514/its-maintenance) | ITS 장비 고장 예측 및 RUL 추정 | **F1 0.85**, MAE 15일 |
+| [road_segmentation](https://github.com/black940514/road_topology) | 도로 토폴로지 분할 (YOLOv8 + SAM) | BoxMOT, TSP6K |
+
+
+### 개인 프로젝트
+
+| Project | Description |
+|---------|-------------|
+| [MOT-Algorithm-Study](https://github.com/black940514/MOT-Algorithm-Study) | 6개 MOT 알고리즘 비교 연구 (22개 실험, 5000+ 프레임) |
+| [ai-code-mentor](https://github.com/black940514/ai-code-mentor) | Claude Code Skill - AI 코드 이해 교육 도구 |
+| [game_rl](https://github.com/black940514/game_rl) | PPO 강화학습 게임 AI |
+| [tistory_writer](https://github.com/black940514/tistory_writer) | AI 논문 리뷰 자동 포스팅 |
+| [upbit_black](https://github.com/black940514/upbit_black) | 암호화폐 자동매매 시스템 |
+| [chatbot_project](https://github.com/black940514/chatbot_project) | 스마트스토어 RAG 챗봇 |
+
+---
+
+## Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=black940514&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%" />
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=black940514&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%" />
+
+</div>
+
+---
+
+## Contact
+
+- Blog: [ty-analyst.tistory.com](https://ty-analyst.tistory.com/) (107+ posts)
+- Email: xodus4352@naver.com
