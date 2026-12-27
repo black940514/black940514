@@ -10,16 +10,16 @@
 
 ### 기술
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Qwen3-VL](https://img.shields.io/badge/Qwen3--VL-615CED?style=for-the-badge)
-![LoRA](https://img.shields.io/badge/LoRA_·_QLoRA-8A2BE2?style=for-the-badge)
-![vLLM](https://img.shields.io/badge/vLLM-2563EB?style=for-the-badge)
-![AI Agent](https://img.shields.io/badge/AI_Agent-1C3C3C?style=for-the-badge)
-![RT-DETRv2](https://img.shields.io/badge/RT--DETRv2-0B7A55?style=for-the-badge)
-![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Python](badges/python.svg)
+![PyTorch](badges/pytorch.svg)
+![Qwen3-VL](badges/qwen3-vl.svg)
+![LoRA](badges/lora.svg)
+![vLLM](badges/vllm.svg)
+![AI Agent](badges/ai-agent.svg)
+![RT-DETRv2](badges/rt-detrv2.svg)
+![TensorRT](badges/tensorrt.svg)
+![FastAPI](badges/fastapi.svg)
+![Docker](badges/docker.svg)
 
 ---
 
